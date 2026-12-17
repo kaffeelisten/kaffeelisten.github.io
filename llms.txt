@@ -26,7 +26,7 @@ Instanz wird mit dem jeweiligen Haus vereinbart.
 - [Verwaltung](https://kaffeelisten.de/#verwaltung): Firmen, Namen und Preise anlegen, PIN-geschützt.
 - [Was gespeichert wird](https://kaffeelisten.de/#inhalt): Firma und Name, kein Konto, Archiv nach einem Monat.
 - [Gute Fragen](https://kaffeelisten.de/#fragen): Häufige Fragen und die Antworten darauf.
-- [Impressum](https://kaffeelisten.de/impressum.html): Kontakt, Impressum und die Datenschutzhinweise zu dieser Website und zur App.
+- [Impressum](https://kaffeelisten.de/impressum.html): Kontakt, Impressum und die Datenschutzhinweise zu dieser Website. Die Demo hat ihre eigenen: https://demo.kaffeelisten.de/datenschutz
 
 ## Ausprobieren
 
